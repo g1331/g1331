@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Umaru&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 84, Total Commits  (last year) : 4884, Total PRs: 1186, Total Issues: 611, Contributed to (last year): 14</desc>
+        <desc id="descId">Total Stars Earned: 84, Total Commits  (last year) : 4895, Total PRs: 1194, Total Issues: 611, Contributed to (last year): 14</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 36.553526757525724;
+        stroke-dashoffset: 36.68778072133026;
       }
     }
   
