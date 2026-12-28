@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="./profile/tenko-banner.svg" width="100%" alt="Tenko / g1331 — automotive software, AI engineering, and automation" />
-</p>
+# Tenko
 
 I build tools for automotive software, AI-assisted engineering, and everyday automation. My work ranges from embedded C and Rust to full-stack applications and multi-agent engineering workflows.
 
