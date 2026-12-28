@@ -2,14 +2,24 @@
   <img src="./profile/hero.svg" width="100%" alt="Umaru / g1331 — AI agents, industrial protocols, and automation" />
 </p>
 
-I build tools that connect AI to practical workflows — from model routing and MCP servers to automotive configuration and chat bots. Currently exploring Rust through hands-on projects.
+I build tools for automotive software, AI-assisted engineering, and everyday automation. My work ranges from embedded C and Rust to full-stack applications and multi-agent engineering workflows.
+
+## Selected projects
+
+| Project | What it does |
+| --- | --- |
+| [**Autra**](https://github.com/g1331/autra) | Classic AUTOSAR R24-11 stack, visual ECU configuration, code generation, CLI, and deterministic virtual ECU testing. |
+| [**Tenko**](https://github.com/g1331/tenko) | Extensible chat group management bot with a web dashboard, plugins, and multi-account support. |
+| [**Phantom Circuit**](https://github.com/g1331/phantom-circuit) | Self-hosted AI engineering orchestration with a project PM, independent development and review agents, and GitHub delivery workflows. |
+| [**AutoRouter**](https://github.com/g1331/AutoRouter) | OpenAI- and Anthropic-compatible API gateway with capability routing, load balancing, failover, and usage accounting. |
+| [**BF-Manager**](https://github.com/g1331/bf-manager) | Battlefield 1 statistics and private-server management platform. |
 
 ## Tools & interests
 
-- **Languages:** Python · Rust · C
-- **AI & tooling:** AI agents · Model Context Protocol · OpenAI · Claude
-- **Protocols & systems:** AUTOSAR · CAN / DBC · ZeroMQ · Satori / OneBot
-- **Application development:** Tauri · Node.js · Chat bots · Automation
+- **Languages:** C · Rust · Python · TypeScript
+- **Automotive & embedded:** Classic AUTOSAR · FreeRTOS · CAN / CAN FD · LIN · UDS · DBC / ARXML
+- **AI & developer tooling:** AI agents · Model Context Protocol · LLM gateways · CI/CD
+- **Application development:** Tauri · React · Next.js · Node.js · Satori / OneBot
 
 ## On GitHub
 
