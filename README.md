@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./profile/hero.svg" width="100%" alt="Tenko / g1331 — automotive software, AI engineering, and automation" />
+  <img src="./profile/tenko-banner.svg" width="100%" alt="Tenko / g1331 — automotive software, AI engineering, and automation" />
 </p>
 
 I build tools for automotive software, AI-assisted engineering, and everyday automation. My work ranges from embedded C and Rust to full-stack applications and multi-agent engineering workflows.
@@ -15,6 +15,6 @@ I build tools for automotive software, AI-assisted engineering, and everyday aut
 
 <!-- Generated daily by .github/workflows/profile-stats.yml. Failed updates keep the last successful cards. -->
 <p align="center">
-  <img src="./profile/stats.svg" width="56%" alt="Tenko's GitHub activity statistics" />
+  <img src="./profile/tenko-stats.svg" width="56%" alt="Tenko's GitHub activity statistics" />
   <img src="./profile/top-langs.svg" width="40%" alt="Most used languages across public repositories" />
 </p>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-labelledby="title desc">
+<title id="title">Tenko / g1331</title><desc id="desc">A Tenko wordmark with an original stylized illustration inspired by Hinanai Tenshi: a peach-adorned hat, blue hair and drifting clouds.</desc>
+<defs><clipPath id="frame"><rect width="1000" height="260" rx="10"/></clipPath><pattern id="paper" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="1" cy="2" r=".4" fill="#F4E1D1" opacity=".07"/></pattern></defs>
+<g clip-path="url(#frame)"><rect width="1000" height="260" fill="#20243F"/><rect width="1000" height="260" fill="url(#paper)"/>
+<path d="M0 0H1000V4H0Z" fill="#AC405E"/><path d="M0 257H1000" stroke="#A5AFC9" stroke-width="1" stroke-opacity=".55"/>
+<g font-family="Georgia, 'Times New Roman', serif">
+<text x="46" y="50" font-family="'Yu Mincho','Noto Serif CJK JP',serif" font-size="20" letter-spacing="3" font-weight="700" fill="#D8ABBA">非想非非想天の娘</text>
+<text x="39" y="156" font-size="112" letter-spacing="-6" font-weight="700" fill="#F5EBDC">Tenko<tspan fill="#B94F6B">.</tspan></text>
+<path d="M47 177H514" stroke="#6C7394" stroke-width="1"/>
+<text x="48" y="211" font-family="Arial, sans-serif" font-size="18" fill="#D9D8E3">Automotive software · AI engineering</text>
+<text x="49" y="235" font-family="Consolas, monospace" font-size="12" letter-spacing="3" font-weight="700" fill="#A7B4D9">GITHUB / g1331</text>
+</g></g><g clip-path="url(#frame)">
+<circle cx="799" cy="129" r="113" fill="#D88988"/>
+<circle cx="799" cy="129" r="101" fill="none" stroke="#F7E6D5" stroke-opacity=".55"/>
+<path d="M530 226C630 176 696 233 763 208S881 138 1000 156V260H530Z" fill="#8A95C4" opacity=".52"/>
+<path d="M515 245C616 194 681 257 771 224S927 155 1000 184" fill="none" stroke="#6772AE" stroke-width="2" opacity=".65"/>
+<g fill="none" stroke="#F1E4D2" stroke-width="1.4" opacity=".8">
+<path d="M580 80h63c17 0 17-18 0-18h-17m33 0h34c13 0 13 13 0 13h-28"/>
+<path d="M868 174h52c16 0 16-14 0-14h-18m29 0h63"/>
+<path d="M583 187h43c14 0 14-13 0-13h-11"/>
+</g>
+<!-- Blue hair and flying ribbons, original stylized vector -->
+<path d="M734 91C700 108 701 143 727 166C757 193 737 219 687 245C756 237 800 236 811 200C826 228 881 253 967 242C903 224 870 191 882 160C907 170 948 168 982 149C939 160 919 135 881 108C852 89 792 72 734 91Z" fill="#42568E"/>
+<path d="M759 105C730 119 733 146 755 167C788 197 747 235 720 245C777 232 795 207 791 179C815 218 865 237 926 240C869 218 842 185 856 152C892 154 936 155 968 144C910 151 893 134 858 109C821 92 785 95 759 105Z" fill="#7087C2"/>
+<path d="M797 114C836 127 818 173 835 197C857 225 901 237 945 246C884 239 839 224 817 195C798 170 816 145 797 114Z" fill="#A5B7DB"/>
+<path d="M732 145C715 180 708 204 659 220C699 222 746 204 758 170" fill="none" stroke="#455A99" stroke-width="11" stroke-linecap="round"/>
+<!-- Collar and shoulders -->
+<path d="M765 168L796 164L807 184C840 194 864 219 880 260H700C704 219 729 193 758 182Z" fill="#F6EBDD"/>
+<path d="M768 180L789 201L800 181L812 191L788 220L752 186Z" fill="#FDF8ED"/>
+<path d="M788 200L816 205L805 219L798 208L791 245L776 245L783 208L767 219L762 204Z" fill="#A63450"/>
+<path d="M709 252L734 223L743 260H703ZM853 229L870 248L879 260H842Z" fill="#435188"/>
+<!-- Profile -->
+<path d="M753 99C753 84 779 78 799 85C817 91 826 105 822 126C819 146 805 165 784 171C773 174 763 169 761 155L761 147L752 140C747 137 751 133 758 126C753 117 751 107 753 99Z" fill="#F6E3D1"/>
+<path d="M768 92C757 100 756 118 762 127L769 111L776 131L782 111C790 127 798 128 803 137L809 112L818 128C826 103 818 91 801 83Z" fill="#7791CB"/>
+<path d="M761 128q7-4 13 0" fill="none" stroke="#392E46" stroke-width="1.8" stroke-linecap="round"/>
+<path d="M764 130q5 1 7-2" fill="none" stroke="#392E46" stroke-width="1.2"/>
+<path d="M762 149q5 1 9-2" fill="none" stroke="#9C5764" stroke-width="1.2" stroke-linecap="round"/>
+<!-- Signature peach hat -->
+<path d="M716 91C724 83 738 78 750 74L761 41C765 29 778 24 790 28L826 42C840 48 846 65 841 77C860 81 877 86 881 95C886 107 855 119 817 119C772 119 711 109 708 100C706 96 710 93 716 91Z" fill="#22293F"/>
+<path d="M715 94C741 108 806 115 857 104C874 100 882 97 879 92" fill="none" stroke="#505A7A" stroke-width="2"/>
+<path d="M754 74C780 89 816 93 842 77L845 88C816 100 781 97 750 83Z" fill="#8D3650"/>
+<path d="M839 56C841 44 852 40 860 46C868 42 875 46 879 54C884 67 875 78 864 83C851 79 839 70 839 56Z" fill="#E2A1A1" stroke="#F8E5D4" stroke-width="1.2"/>
+<path d="M859 47C849 34 835 35 832 38C840 44 846 51 859 47Z" fill="#669080"/>
+<path d="M862 48C865 36 875 31 882 34C876 41 871 47 862 48Z" fill="#759E8C"/>
+<path d="M861 51C864 60 866 71 864 79" stroke="#BC6D80" stroke-width="1.2" fill="none"/>
+<!-- Ornamental wind strokes -->
+<g fill="none" stroke="#E7CED1" stroke-width="1.7" stroke-linecap="round">
+<path d="M897 42C916 31 941 34 954 44M919 50C948 57 958 48 978 52"/>
+<path d="M627 136C648 125 665 127 683 136"/>
+</g>
+<g transform="translate(931 18)"><rect width="49" height="49" rx="2" fill="#9C3855"/><text x="24.5" y="33" text-anchor="middle" font-family="'Yu Mincho','Noto Serif CJK JP',serif" font-weight="700" font-size="31" fill="#F5E7D9">天</text></g>
+</g></svg>
